@@ -4,6 +4,10 @@
 
 A comprehensive suite of Model Context Protocol (MCP) servers for managing Palo Alto Networks firewalls and services through a unified API interface.
 
+<a href="https://glama.ai/mcp/servers/@packetracer/mcpserver">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@packetracer/mcpserver/badge" alt="Palo Alto Networks Server Suite MCP server" />
+</a>
+
 ## Table of Contents
 
 - [Overview](#overview)
